@@ -1,0 +1,130 @@
+/*--------------------------------------------------------------------------
+   .g-footer
+---------------------------------------------------------------------------*/
+.g-footer {
+	padding: 100px 0 50px;
+
+	@include mq-sp {
+		padding: 40px 0 30px;
+	}
+
+	&__fnav {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		margin-bottom: 50px;
+
+		@include mq-sp {
+			margin-bottom: 30px;
+		}
+
+		.sns {
+			display: flex;
+			justify-content: center;
+
+			&__item {
+				margin: 0 20px;
+
+				@include mq-sp {
+					margin: 0 8px;
+				}
+
+				a,
+				span {
+					display: flex;
+					justify-content: center;
+					align-items: center;
+					width: 32px;
+					height: 32px;
+
+					@include mq-sp {
+						width: 34px;
+						height: 34px;
+					}
+				}
+
+				a {
+					.mode-pc &:hover img {
+						animation: t_bounce 2s ease-in-out;
+
+						@keyframes t_bounce {
+							5%  { transform: scale(1.2, .8); }
+							10% { transform: scale(.8, 1.2) translateY(-2px); }
+							15% { transform: scale(1, 1); }
+						}
+					}
+				}
+
+				&--ig img {
+					width: 32px;
+					height: 32px;
+
+					@include mq-sp {
+						width: 26px;
+						height: auto;
+					}
+				}
+
+				&--tw img {
+					width: 32px;
+					height: 28px;
+
+					@include mq-sp {
+						width: 26px;
+						height: auto;
+					}
+				}
+
+				&--fb img {
+					width: 21px;
+					height: 32px;
+
+					@include mq-sp {
+						width: 17px;
+						height: auto;
+					}
+				}
+
+				&--yt img {
+					width: 32px;
+					height: 23px;
+
+					@include mq-sp {
+						width: 34px;
+						height: auto;
+					}
+				}
+
+				&--nt img {
+					width: 28px;
+					height: 32px;
+
+					@include mq-sp {
+						width: 26px;
+						height: auto;
+					}
+				}
+
+				&--gd img {
+					width: 32px;
+					height: 30px;
+
+					@include mq-sp {
+						width: 30px;
+						height: auto;
+					}
+				}
+			}
+		}
+	}
+
+	&__copy {
+		font-size: 18px;
+		text-align: center;
+    letter-spacing: .08em;
+
+		@include mq-sp {
+			font-size: 13px;
+		}
+	}
+}

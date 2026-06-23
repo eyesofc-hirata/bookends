@@ -1,0 +1,134 @@
+@import '../_import.scss';
+
+/*--------------------------------------------------------------------------
+   html
+---------------------------------------------------------------------------*/
+html {
+	// -ms-overflow-style: none;
+}
+
+/* media query -> sp
+=================================================================*/
+@media #{$bp-sp} {
+  html {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+
+/*--------------------------------------------------------------------------
+   head
+---------------------------------------------------------------------------*/
+head {
+	font-family: 'pc';
+}
+
+/* media query -> sp
+=================================================================*/
+@media #{$bp-sp} {
+	head {
+		font-family: 'sp';
+	}
+}
+
+
+/*--------------------------------------------------------------------------
+   body
+---------------------------------------------------------------------------*/
+body {
+	// min-width: $min-width-pc;
+	color: $font-color-basic;
+	font-family: $font-family;
+	font-size: $font-size-pc;
+	font-weight: $font-weight-win;
+	line-height: $line-height;
+	background-color: #000;
+
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+.os-mac body{
+	font-weight: $font-weight-mac;
+}
+
+
+/* media query -> sp
+=================================================================*/
+@media #{$bp-sp} {
+	body {
+		width: 100%;
+		min-width: $min-width-sp;
+		height: auto;
+		font-size: $font-size-sp;
+		line-height: $line-height-sp;
+	}
+}
+
+
+/*--------------------------------------------------------------------------
+   a
+---------------------------------------------------------------------------*/
+a {
+	outline: none;
+	color: $link-color;
+	text-decoration: $link-text-decoration;
+	-webkit-tap-highlight-color: $link-tap-highlight-color;
+
+	&:link,
+	&:visited {
+		text-decoration: none;
+	}
+}
+
+
+/*--------------------------------------------------------------------------
+   reset
+---------------------------------------------------------------------------*/
+*{
+	word-wrap: break-word;
+	outline: none;
+}
+
+img{
+	vertical-align: top;
+}
+ul,ol {
+	list-style: none;
+}
+
+
+/* Placeholder
+-----------------------------------------------*/
+::-webkit-input-placeholder {
+	color: rgba(255,255,255,.6);
+}
+
+::-moz-placeholder {
+	color: rgba(255,255,255,.8);
+}
+
+:-ms-input-placeholder {
+	color: rgba(255,255,255,.6);
+}
+
+:-moz-placeholder {
+	color: rgba(255,255,255,.6);
+}
+
+
+/*--------------------------------------------------------------------------
+   selection
+---------------------------------------------------------------------------*/
+::-moz-selection {
+	background-color: $selection-background-color;
+	color: $selection-color;
+	text-shadow: $selection-text-shadow;
+}
+
+::selection {
+	background-color: $selection-background-color;
+	color: $selection-color;
+	text-shadow: $selection-text-shadow;
+}

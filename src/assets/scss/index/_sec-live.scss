@@ -1,0 +1,306 @@
+/*--------------------------------------------------------------------------
+   sec-live
+---------------------------------------------------------------------------*/
+.sec-live {
+
+	@include mq-sp {
+
+	}
+
+	&__txt {
+		font-size: 18px;
+		padding: 30px 0 50px;
+		text-align: center;
+		font-weight: 500;
+
+		@include mq-sp {
+			padding: 20px 0 35px;
+			font-size: 16px;
+		}
+	}
+
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+
+		@include mq-sp {
+			display: block;
+			margin-top: -15px;
+		}
+	}
+
+	&__list--past {
+		@include mq-sp {
+			margin-top: -8px;
+		}
+
+		.sec-live__list-date {
+			width: 235px;
+
+			@include mq-sp {
+				width: auto;
+			}
+		}
+
+		.sec-live__list-txt {
+			width: calc(100% - 235px);
+
+			@include mq-sp {
+				width: auto;
+			}
+		}
+	}
+
+	&__list-date {
+		width: 190px;
+		margin-top: 40px;
+		line-height: 2.5;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 25px;
+		}
+	}
+
+	&__list-txt {
+		position: relative;
+		width: calc(100% - 190px);
+		margin-top: 40px;
+		padding-bottom: 30px;
+		line-height: 2.5;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 5px;
+			line-height: 1.9;
+		}
+
+		&::before {
+			position: absolute;
+			bottom: 0;
+			left: 0;
+			width: 30px;
+			height: 2px;
+			background: #fff;
+			content: '';
+
+			@include mq-sp {
+				width: 15px;
+				height: 1px;
+			}
+		}
+
+		a {
+			text-decoration: underline;
+
+			.mode-pc &:hover {
+				text-decoration: none;
+			}
+		}
+	}
+
+	&__list-inner {
+		display: none;
+		padding: 10px 0 20px;
+
+		@include mq-sp {
+			padding: 10px 0 5px;
+		}
+	}
+
+	&__list-btn {
+		margin-top: 20px;
+
+		@include mq-sp {
+			margin-top: 15px;
+		}
+
+		.open {
+			display: inline;
+		}
+
+		.close {
+			display: none;
+		}
+	}
+
+	/* open */
+
+	.is-open &__list-btn {
+		.open {
+			display: none;
+		}
+		.close {
+			display: inline;
+		}
+	}
+
+	/* past */
+
+	&__past {
+		padding-top: 80px;
+
+		@include mq-sp {
+			padding-top: 30px;
+		}
+	}
+
+	&__past-inner {
+		display: none;
+		padding: 50px 0 100px;
+
+		@include mq-sp {
+			padding: 20px 0 50px;
+		}
+	}
+
+	&__past-hdg {
+		font-size: 24px;
+		text-align: center;
+
+		@include mq-sp {
+			font-size: 16px;
+		}
+	}
+
+	&__past-btn {
+		width: 428px;
+		height: 82px;
+		margin: 0 auto;
+		font-size: 20px;
+
+		@include mq-sp {
+			width: 100%;
+			height: 55px;
+			font-size: 14px;
+		}
+
+		a {
+			position: relative;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			width: 100%;
+			height: 82px;
+			border: 1px solid #fff;
+			transition: 0.3s;
+
+			@include mq-sp {
+				height: 55px;
+			}
+
+			&::before {
+				position: absolute;
+				top: 24px;
+				right: 26px;
+				width: 22px;
+				height: 22px;
+				border-left: 2px solid #fff;
+				border-bottom: 2px solid #fff;
+				transform: rotate(-45deg);
+				content: '';
+
+				@include mq-sp {
+					top: 18px;
+					right: 16px;
+					width: 12px;
+					height: 12px;
+					border-width: 1px;
+				}
+			}
+
+			.open {
+				display: inline;
+			}
+
+			.close {
+				display: none;
+			}
+		}
+
+		.mode-pc & a:hover {
+			background: #000;
+			border-color: #000;
+		}
+	}
+
+	.is-open &__past-btn {
+
+		a {
+			&::before {
+				top: 37px;
+				transform: rotate(135deg);
+
+				@include mq-sp {
+					top: 26px;
+				}
+			}
+
+			.open {
+				display: none;
+			}
+
+			.close {
+				display: inline;
+			}
+		}
+	}
+}
+
+.sec-live .live-info {
+	display: flex;
+	flex-wrap: wrap;
+	margin-top: -10px;
+
+	@include mq-sp {
+		display: block;
+		margin-top: 0;
+	}
+
+	&__hdg {
+		width: 82px;
+		margin-top: 10px;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 5px;
+		}
+	}
+
+	&__txt {
+		width: calc(100% - 82px);
+		margin-top: 10px;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 5px;
+		}
+	}
+}
+
+.sec-live .live-img {
+	margin-top: 30px;
+	padding-left: 82px;
+
+	@include mq-sp {
+		margin-top: 20px;
+		padding-left: 0;
+	}
+
+	img {
+		// max-width: 500px;
+		width: 100%;
+		height: auto;
+	}
+
+	figcaption {
+		margin-top: 10px;
+		font-size: 14px;
+		line-height: 1.5;
+
+		@include mq-sp {
+			margin-top: 8px;
+			font-size: 12px;
+		}
+	}
+}

@@ -1,0 +1,26 @@
+@import '../_import.scss';
+
+/*--------------------------------------------------------------------------
+   l-wrap
+---------------------------------------------------------------------------*/
+.l-wrap {
+	position: relative;
+	margin: 0 auto;
+}
+
+.l-section {
+	width: 1024px;
+	padding: 0 12px;
+	margin: 0 auto;
+	box-sizing: border-box;
+
+	@include mq-tb {
+		width: 100%;
+		padding: 0;
+	}
+
+	@include mq-sp {
+		width: auto;
+		padding: 0;
+	}
+}

@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: php:php8.1
+    container_name: bookends_web  # 要ユニーク
+    ports:
+      - "8000:80"
+    volumes:
+      - ./dist:/var/www/html

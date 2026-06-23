@@ -1,0 +1,51 @@
+{
+  "name": "dev_template",
+  "version": "4.0.1",
+  "description": "FrontEnd develop tools pack",
+  "main": "gulpfile.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "EyesOfC",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.21.8",
+    "@babel/preset-env": "^7.21.5",
+    "browser-sync": "^2.29.1",
+    "connect-ssi": "^1.1.1",
+    "css-mqpacker": "^7.0.0",
+    "del": "^6.0.0",
+    "gulp": "^4.0.2",
+    "gulp-babel": "^8.0.0",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-concat": "^2.6.0",
+    "gulp-eslint": "^6.0.0",
+    "gulp-html-beautify": "^1.0.1",
+    "gulp-imagemin": "^7.1.0",
+    "gulp-notify": "^4.0.0",
+    "gulp-plumber": "^1.2.1",
+    "gulp-postcss": "^9.0.1",
+    "gulp-rename": "^2.0.0",
+    "gulp-sass": "^5.1.0",
+    "gulp-sourcemaps": "^3.0.0",
+    "gulp-uglify": "^3.0.2",
+    "imagemin-jpegtran": "^5.0.2",
+    "imagemin-pngquant": "^9.0.2",
+    "postcss-cssnext": "^3.1.1",
+    "sass": "^1.62.1"
+  },
+  "dependencies": {
+    "easing": "*",
+    "gsap": "^1.19.0",
+    "jquery": "^3.1.0",
+    "jquery-match-height": "*",
+    "perfect-scrollbar": "^1.4.0",
+    "prismjs": "^1.29.0",
+    "ress": "*",
+    "sanitize": "*",
+    "stats.js": "*",
+    "slick-carousel": "^1.6.0",
+    "velocity-animate": "*",
+    "sticky-sidebar": "^3.3.1"
+  }
+}

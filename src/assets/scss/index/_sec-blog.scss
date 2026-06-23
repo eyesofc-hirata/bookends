@@ -1,0 +1,58 @@
+/*--------------------------------------------------------------------------
+   sec-blog
+---------------------------------------------------------------------------*/
+.sec-blog {
+	color: #000;
+
+	@include mq-sp {
+
+	}
+	
+	&__list {
+		display: flex;
+		flex-wrap: wrap;
+		margin-top: -40px;
+		line-height: 2.5;
+
+		@include mq-sp {
+			display: block;
+			margin-top: 0px;
+			line-height: 1.54;
+		}
+	}
+	
+	&__list-date {
+		width: 160px;
+		margin-top: 30px;
+
+		@include mq-sp {
+			width: auto;
+		}
+	}
+	
+	&__list-txt {
+		width: calc(100% - 160px);
+		margin-top: 30px;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 10px;
+		}
+		
+		a {
+			text-decoration: underline;
+			
+			.mode-pc &:hover {
+				text-decoration: none;
+			}
+		}
+	}
+	
+	&__btn {
+		margin-top: 90px;
+
+		@include mq-sp {
+			margin-top: 50px;
+		}
+	}
+}

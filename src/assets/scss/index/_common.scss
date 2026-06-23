@@ -1,0 +1,199 @@
+/*--------------------------------------------------------------------------
+   common
+---------------------------------------------------------------------------*/
+
+/* section-deg
+-----------------------------------------------------------------*/
+.l-wrap {
+	padding: 120px 0 60px;
+	min-height: 500px;
+	z-index: 1;
+
+	@include mq-sp {
+		padding: 56px 0 50px;
+		min-height: auto;
+		height: initial;
+	}
+}
+
+
+.section-deg {
+	position: relative;
+	width: 100%;
+	letter-spacing: 0.1em;
+
+	&::after {
+		content: '';
+	  position: absolute;
+	  top: 0;
+	  left: 0;
+	  width: 150%;
+	  height: 100%;
+	  margin: 0 -20% 0;
+	  background: #fff;
+	  transform-origin: right center;
+	  transform: rotate(-2deg);
+	  z-index: 0;
+
+		@include mq-sp {
+			width: 200%;
+		}
+	}
+}
+
+.sec-info::after {
+	background: #fff;
+}
+.sec-live::after {
+	background: $color-primary;
+}
+.sec-profile::after {
+	background: $color-gray;
+}
+.sec-discography::after {
+	background: $color-primary;
+}
+.sec-movie::after {
+	background: $color-gray;
+}
+.sec-goods::after {
+	background: $color-primary;
+}
+.sec-blog::after {
+	background: #fff;
+}
+.sec-contact::after {
+	background: $color-primary;
+}
+
+
+/* animation is-anim
+-----------------------------------------------------------------*/
+.section-deg.is-animate {
+	//transform: translateY(-30px);
+	transition: transform .6s ease-in-out;
+
+	@include mq-sp {
+		//transform: translateY(-20px);
+	}
+
+	.m-section-heading {
+		img {
+			opacity: 0;
+			transform: translateY(100px);
+			transition: opacity .6s ease-in-out, transform 1s $ease-out-back;
+
+			@include mq-sp {
+				transform: translateY(40px);
+			}
+		}
+
+		&::after {
+			transform: scale(0, 1);
+			transition: transform .4s $ease-out-back;
+		}
+	}
+
+	.m-section-lead {
+		opacity: 0;
+		transform: translateY(100px);
+		transition: opacity .6s ease-in-out, transform 1s $ease-out-quint;
+
+		@include mq-sp {
+			transform: translateY(40px);
+		}
+	}
+
+	.l-section {
+		opacity: 0;
+		//transform: translateY(100px);
+		transition: opacity .6s ease-in-out, transform 1s $ease-out-quint;
+
+		@include mq-sp {
+			transform: translateY(40px);
+		}
+	}
+
+	&::after {
+		transition: background-color .4s ease-in-out;
+	}
+
+	&.sec-info::after {
+		background-color: $color-primary;
+	}
+	&.sec-live::after {
+		background-color: #fff;
+	}
+	&.sec-profile::after {
+		background-color: $color-primary;
+	}
+	&.sec-discography::after {
+		background-color: $color-gray;
+	}
+	&.sec-movie::after {
+		background-color: $color-primary;
+	}
+	&.sec-goods::after {
+		background-color: $color-gray;
+	}
+	&.sec-blog::after {
+		background-color: $color-primary;
+	}
+	&.sec-contact::after {
+		background-color: #fff;
+	}
+}
+
+.section-deg.is-animated {
+	//transform: translateY(0);
+
+	.m-section-heading {
+		img {
+			opacity: 1;
+			transform: translateY(0);
+			transition-delay: .2s;
+		}
+
+		&::after {
+			transform: scale(1, 1);
+			transition-delay: .6s;
+		}
+	}
+
+	.m-section-lead {
+		opacity: 1;
+		transform: translateY(0);
+		transition-delay: .6s;
+	}
+
+	.l-section {
+		opacity: 1;
+		//transform: translateY(0);
+		transition-delay: 1s;
+	}
+
+	&.sec-info::after {
+		background-color: #fff;
+	}
+	&.sec-live::after {
+		background-color: $color-primary;
+	}
+	&.sec-profile::after {
+		background-color: $color-gray;
+	}
+	&.sec-discography::after {
+		background-color: $color-primary;
+	}
+	&.sec-movie::after {
+		background-color: $color-gray;
+	}
+	&.sec-goods::after {
+		background-color: $color-primary;
+	}
+	&.sec-blog::after {
+		background-color: #fff;
+	}
+	&.sec-contact::after {
+		background-color: $color-primary;
+	}
+}

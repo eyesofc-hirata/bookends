@@ -1,0 +1,51 @@
+/*--------------------------------------------------------------------------
+   sec-goods
+---------------------------------------------------------------------------*/
+.sec-goods {
+
+	@include mq-sp {
+
+	}
+
+	&__list {
+		@include mq-sp {
+			margin: 0 -20px;
+		}
+	}
+
+	&__item {
+		width: 250px;
+		margin: 0 42.5px;
+		text-align: center;
+
+
+		@include mq-sp {
+			width: auto;
+			margin: 0 10px;
+		}
+
+		img {
+			width: 100%;
+			height: auto;
+		}
+
+		figcaption {
+			display: block;
+			margin-top: 14px;
+			font-size: 14px;
+			line-height: 1.7;
+
+			@include mq-sp {
+				font-size: 13px;
+			}
+		}
+	}
+
+	&__btn {
+		margin-top: 60px;
+
+		@include mq-sp {
+			margin-top: 40px;
+		}
+	}
+}

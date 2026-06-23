@@ -1,0 +1,163 @@
+/*--------------------------------------------------------------------------
+   sec-discography
+---------------------------------------------------------------------------*/
+.sec-discography {
+
+	@include mq-sp {
+
+	}
+
+	&__contents {
+		position: relative;
+		display: flex;
+		justify-content: space-between;
+		margin-bottom: 150px;
+
+		@include mq-sp {
+			display: block;
+			margin-bottom: 100px;
+		}
+
+		&::after {
+			position: absolute;
+			bottom: -75px;
+			left: calc(50% - 25px);
+			width: 50px;
+			height: 3px;
+			background-color: #fff;
+			content: '';
+
+			@include mq-sp {
+				bottom: -50px;
+				left: calc(50% - 15px);
+				width: 30px;
+				height: 2px;
+			}
+		}
+
+		&:last-child {
+			margin-bottom: 0;
+
+			&::after {
+				display: none;
+			}
+		}
+	}
+
+	&__jacket {
+		width: 300px;
+
+		@include mq-tb {
+			width: 40%;
+		}
+
+		@include mq-sp {
+			width: auto;
+			margin: 0 0 25px;
+		}
+
+		figure {
+			img {
+				width: 100%;
+				height: auto;
+			}
+		}
+
+		.player {
+			padding-top: 15px;
+
+			iframe {
+				height: 120px;
+
+				@include mq-tb {
+					height: 150px;
+				}
+
+				@include mq-sp {
+					height: 160px;
+				}
+
+				@include mq-sp-min {
+					height: 120px;
+				}
+			}
+		}
+
+		.txt {
+			padding-top: 10px;
+			font-size: 14px;
+
+			a {
+				text-decoration: underline;
+
+				.mode-pc &:hover {
+					text-decoration: none;
+				}
+			}
+		}
+	}
+
+	&__body {
+		width: 635px;
+
+		@include mq-tb {
+			width: 55%;
+		}
+
+		@include mq-sp {
+			width: auto;
+		}
+
+    &--2 {
+      width: 100%;
+    }
+	}
+
+	&__hdg {
+		font-size: 22px;
+		margin: -0.5em 0 0.5em;
+
+		@include mq-sp {
+			font-size: 16px;
+			margin: 0 0 1em;
+		}
+	}
+
+	&__info {
+		display: flex;
+		flex-wrap: wrap;
+		line-height: 2.375;
+
+		@include mq-sp {
+			display: block;
+			line-height: 1.9;
+		}
+	}
+
+	&__info-hdg {
+		width: 170px;
+		margin-top: 5px;
+
+		@include mq-sp {
+			width: auto;
+			margin-top: 15px;
+		}
+	}
+
+	&__info-txt {
+		width: calc(100% - 170px);
+		margin-top: 5px;
+
+		@include mq-sp {
+			width: auto;
+		}
+
+		a {
+			text-decoration: underline;
+
+			.mode-pc &:hover {
+				text-decoration: none;
+			}
+		}
+	}
+}
