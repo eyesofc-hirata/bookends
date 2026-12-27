@@ -272,10 +272,10 @@ $live_flg = true;
                                                 </dd>
                                             </dl>
                                             <figure class="live-img">
-                                                <img src="assets/img/index/live_img_20270124_01.png" alt="SOUND CROSSING">
+                                                <img src="assets/img/index/live_img_20270124_01.jpg" alt="ouilow presents「SOUND CROSSING」">
                                             </figure>
                                             <figure class="live-img">
-                                                <img src="assets/img/index/live_img_20270124_02.png" alt="SOUND CROSSING">
+                                                <img src="assets/img/index/live_img_20270124_02.jpg" alt="ouilow presents「SOUND CROSSING」">
                                             </figure>
                                         </div>
                                         <p class="sec-live__list-btn sec-live__list-btn--close"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
