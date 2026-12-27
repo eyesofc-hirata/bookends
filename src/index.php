@@ -79,7 +79,7 @@ $live_flg = true;
                         <h1 class="m-section-heading"><span><img src="/assets/img/common/hdg_info_k.svg" alt="新着情報"></span></h1>
                         <div class="l-section">
                             <dl class="sec-info__list">
-                                <dt class="sec-info__list-date">2026/06/01</dt>
+                                <dt class="sec-info__list-date">2026/12/01</dt>
                                 <dd class="sec-info__list-txt">ライブ情報更新しました！
  									<div class="sec-info__list-inner">
                                          <p>
@@ -89,40 +89,7 @@ $live_flg = true;
  									</div>
  									<p class="sec-info__list-btn"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
  								</dd>
-                                <dt class="sec-info__list-date">2023/12/09</dt>
-                                <dd class="sec-info__list-txt">配信限定シングル「めざめ（Wake up! Christmas）」一斉配信決定！
-                                    <div class="sec-info__list-inner">
-                                        <p>
-                                            12月23日より配信限定4thシングル「めざめ（Wake up! Christmas）」の配信が決定しました。<br>
-                                            各配信サイトで試聴・購入が可能です。<br>
-                                            素敵なジャケットは今回もイラストレーター <a href="https://twitter.com/teradamay" target="_blank">寺田マユミ</a>さんに手がけていただきました。<br>
-                                            →&nbsp;<a href="#discography" class="js-scroller">詳細を見る</a>
-                                        </p>
-                                    </div>
-                                    <p class="sec-info__list-btn"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
-                                </dd>
-                                <dt class="sec-info__list-date">2023/11/25</dt>
-                                <dd class="sec-info__list-txt">新メンバー加入のお知らせ
- 									<div class="sec-info__list-inner">
-                                         <p>
-                                            11/24のムジカジャポニカのライブよりTateFujiのメンバーでおなじみの立岩がギター・コーラスで加入しました。<br>
-                                            これまで以上に深みと幅の広がったブックエンズをお楽しみに！
- 										</p>
- 									</div>
- 									<p class="sec-info__list-btn"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
- 								</dd>
-                                <dt class="sec-info__list-date">2023/03/23</dt>
-                                <dd class="sec-info__list-txt">配信限定EP「silver tabby EP」一斉配信開始！
-                                    <div class="sec-info__list-inner">
-                                        <p>
-                                            3月23日より配信限定EP「silver tabby EP」の配信が開始しました。<br>
-                                            各配信サイトで試聴・購入が可能です。<br>
-                                            素敵なジャケットは今回もイラストレーター <a href="https://twitter.com/teradamay" target="_blank">寺田マユミ</a>さんに手がけていただきました。<br>
-                                            →&nbsp;<a href="#discography" class="js-scroller">詳細を見る</a>
-                                        </p>
-                                    </div>
-                                    <p class="sec-info__list-btn"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
-                                </dd>
+\\
                                 <?php /*
                                 <dt class="sec-info__list-date">2023/01/15</dt>
                                 <dd class="sec-info__list-txt">3/4（土） 初の東京ライブが決定！
@@ -281,28 +248,34 @@ $live_flg = true;
                         <div class="l-section">
                             <?php if ($live_flg) { ?>
                                 <dl class="sec-live__list">
-                                    <dt class="sec-live__list-date">2026/8/9（日）</dt>
+                                    <dt class="sec-live__list-date">2027/1/24（日）</dt>
                                     <dd class="sec-live__list-txt">
                                         <dl class="live-info">
                                             <dt class="live-info__hdg">【会場】</dt>
                                             <dd class="live-info__txt"><a href="https://iori-unshudo.com/" target="_blank">北浜・雲州堂</a></dd>
                                             <dt class="live-info__hdg">【時間】</dt>
-                                            <dd class="live-info__txt">開場 18:00 / 開演 18:30 </dd>
+                                            <dd class="live-info__txt">開場 12:15/ 開演 12:45 </dd>
                                             <dt class="live-info__hdg">【料金】</dt>
-                                            <dd class="live-info__txt">前売：4000円 / 当日：4500円 +1ドリンクオーダー600円</dd>
+                                            <dd class="live-info__txt">2400円 +1ドリンクオーダー</dd>
                                             <dt class="live-info__hdg">【共演】</dt>
-                                            <dd class="live-info__txt">綿内克幸（ゲスト 西村哲也、OSAKA TENDER WEEKEND BAND）/ トロイと僕らは</dd>
+                                            <dd class="live-info__txt">ouilow / たなかけん（百景）from 台湾</dd>
                                         </dl>
                                         <div class="sec-live__list-inner">
                                             <dl class="live-info">
                                                 <dt class="live-info__hdg">【詳細】</dt>
                                                 <dd class="live-info__txt">
-                                                    OSAKA TENDER WEEKENDERS 〜世界と週末に優しさを〜<br>
-                                                    ご予約はこちらから→&nbsp;<a href="#contact" class="js-scroller">ご予約フォーム</a>
+                                                1月24日（日）、大阪・雲州堂にて開催される<br>
+                                                ouilow presents「SOUND CROSSING」に出演します！<br>
+                                                今回は台湾から、たなかけんさん（百景）を迎えてのリリースツアー大阪編。<br>
+                                                ouilowさんとともに、日曜日のお昼にお届けします。<br>
+                                                ご予約はこちらから→&nbsp;<a href="#contact" class="js-scroller">ご予約フォーム</a>
                                                 </dd>
                                             </dl>
                                             <figure class="live-img">
-                                                <img src="assets/img/index/live_img_20260809_01.jpg" alt="">
+                                                <img src="assets/img/index/live_img_20270124_01.png" alt="SOUND CROSSING">
+                                            </figure>
+                                            <figure class="live-img">
+                                                <img src="assets/img/index/live_img_20270124_02.png" alt="SOUND CROSSING">
                                             </figure>
                                         </div>
                                         <p class="sec-live__list-btn sec-live__list-btn--close"><a href="#"><span class="open">[+ 詳細を見る]</span><span class="close">[- 詳細を閉じる]</span></a></p>
@@ -354,7 +327,16 @@ $live_flg = true;
                                 <div class="sec-live__past-inner">
                                     <h2 class="sec-live__past-hdg">過去のライブ</h2>
                                     <dl class="sec-live__list sec-live__list--past">
-                                    <dt class="sec-live__list-date">2025/6/7</dt>
+                                        <dt class="sec-live__list-date">2025/8/9</dt>
+                                        <dd class="sec-live__list-txt">
+                                            <dl class="live-info">
+                                                <dt class="live-info__hdg">【会場】</dt>
+                                                <dd class="live-info__txt">北浜・雲州堂</dd>
+                                                <dt class="live-info__hdg">【共演】</dt>
+                                                <dd class="live-info__txt">綿内克幸（ゲスト 西村哲也、OSAKA TENDER WEEKEND BAND）/ トロイと僕らは</dd>
+                                            </dl>
+                                        </dd>
+                                        <dt class="sec-live__list-date">2025/6/7</dt>
                                         <dd class="sec-live__list-txt">
                                             <dl class="live-info">
                                                 <dt class="live-info__hdg">【会場】</dt>
